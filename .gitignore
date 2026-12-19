@@ -5,3 +5,4 @@ dist/
 .env.*
 *.bak
 *.tmp
+frontend/qr.generated.ts

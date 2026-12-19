@@ -1,7 +1,7 @@
 [plugin]
 id = "local.steam.kzt-rub"
 name = "Тенге в рублях"
-version = "1.0.0"
+version = "1.1.0"
 author = "Local"
 description = "Примерная стоимость в рублях рядом с ценой в тенге."
 [backend]

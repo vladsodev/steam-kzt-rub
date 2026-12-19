@@ -4,7 +4,8 @@
   "scripts": {
     "build": "starlight pack --release",
     "test": "node --test test.js && fengari check.lua",
-    "prepare": "starlight lsp"
+    "prepare": "starlight lsp",
+    "prebuild": "node embed-qr.js"
   },
   "devDependencies": {
     "@steambrew/starlight": "^1.1.7",
