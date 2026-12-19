@@ -1,0 +1,7 @@
+.millennium/
+node_modules/
+dist/
+.env
+.env.*
+*.bak
+*.tmp

@@ -1,0 +1,15 @@
+[plugin]
+id = "local.steam.kzt-rub"
+name = "Тенге в рублях"
+version = "1.0.0"
+author = "Local"
+description = "Примерная стоимость в рублях рядом с ценой в тенге."
+[backend]
+entry = "backend/main.lua"
+sources = ["backend/**/*.lua"]
+[frontend]
+entry = "frontend/index.tsx"
+[webkit]
+entry = "webview/store.js"
+[compiler]
+output_path = "dist/local.steam.kzt-rub.star"

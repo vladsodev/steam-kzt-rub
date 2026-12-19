@@ -1,0 +1,14 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "starlight pack --release",
+    "test": "node --test test.js && fengari check.lua",
+    "prepare": "starlight lsp"
+  },
+  "devDependencies": {
+    "@steambrew/starlight": "^1.1.7",
+    "fengari-node-cli": "^0.1.0",
+    "jsdom": "^31.3.0"
+  }
+}
