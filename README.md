@@ -2,7 +2,7 @@
 
 Плагин показывает примерную стоимость игр в рублях рядом с ценой в тенге в магазине Steam для Windows. При скидке пересчитывает итоговую цену. Регион, баланс и валюта оплаты остаются прежними.
 
-**Windows x64** · В разделе **Releases → Latest → Assets** скачайте **Steam-KZT-RUB-Setup.exe**.
+**[Скачать установщик для Windows x64](https://github.com/vladsodev/steam-kzt-rub/releases/latest/download/Steam-KZT-RUB-Setup.exe)** · [Все файлы релиза](https://github.com/vladsodev/steam-kzt-rub/releases/latest)
 
 | Пример | Цена в магазине | С плагином |
 | --- | ---: | ---: |
@@ -27,7 +27,7 @@ Get-FileHash .\Steam-KZT-RUB-Setup.exe -Algorithm SHA256
 
 ## Ручная установка и отключение
 
-Если Millennium уже установлен, скачайте файл **local.steam.kzt-rub.star** в разделе **Releases**. Положите файл в папку `millennium\plugins` внутри папки Steam. Перезапустите клиент, откройте **Steam → Millennium → Плагины**, включите **Тенге в рублях**, сохраните изменения и подтвердите перезагрузку.
+Если Millennium уже установлен, скачайте файл [local.steam.kzt-rub.star](https://github.com/vladsodev/steam-kzt-rub/releases/latest/download/local.steam.kzt-rub.star). Положите файл в папку `millennium\plugins` внутри папки Steam. Перезапустите клиент, откройте **Steam → Millennium → Плагины**, включите **Тенге в рублях**, сохраните изменения и подтвердите перезагрузку.
 
 Чтобы отключить пересчёт, выключите плагин в том же меню и сохраните изменения. Для удаления плагина после отключения закройте Steam и удалите `local.steam.kzt-rub.star` из папки плагинов. Сам Millennium при этом останется установленным.
 
